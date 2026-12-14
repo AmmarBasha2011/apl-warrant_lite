@@ -1,0 +1,20 @@
+{
+  "name": "warrant_lite",
+  "package": "warrant-lite",
+  "version": "1.0.0",
+  "title": "مكتبة warrant_lite للغة APL",
+  "description": "مكتبة warrant_lite للغة APL. كلمات عربية للغة APL تلف حزمة warrant_lite.",
+  "entry": "warrant_lite_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "warrant-lite"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "warrant_lite"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-warrant_lite"
+}
